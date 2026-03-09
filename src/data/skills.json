@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Hacking",
+    "baseAttribute": "Intelligence",
+    "restriction": "Only characters from the 3000 Juncture can start play with this skill.",
+    "physicalAbility": "You know how to navigate the HyperNet and how to use specialized programs to penetrate secure areas, steal data, control equipment and crash systems and attack other hackers. An entire chapter has been devoted to the use of this skill.",
+    "knowledge": "You are familiar with all kinds of programs and equipment that can be used to break into unauthorized sites on the HyperNet. You can identified other hackers and artificial intelligences in the HyperNet and can determine their strengths. You know the names of all the legendary hackers of the past and know the handles of all the great hackers of the present day.",
+    "contacts": "You know Hackers, Artificial Intelligences, and others who travel the HyperNet. You know where to find these people."
+  },
+  {
+    "name": "Psychic Ability",
+    "baseAttribute": "Willpower",
+    "restriction": "Only characters from the 3000 Juncture can start play with this skill.",
+    "physicalAbility": "You have unlocked the secrets of the mind and can call upon fantastic mental powers. An entire chapter has been devoted to the use of this skill.",
+    "knowledge": "You know all kinds of mental disciplines through years of training your mind and learning from other psychics who mastered their powers. You have a theoretical understanding of ESP, Precognition, Telekinesis, Telepathy, Subliminal Suggestion and other Psychic abilities. You can communicate with other Psychics and determine what kind of powers they have. You know the names of all the early founders of psychic ability and can recognize all the great psychics of the present day.",
+    "contacts": "You know other Psychics and the places where they gather to train."
+  },
+  {
+    "name": "Robotic Device",
+    "baseAttribute": "Constitution",
+    "restriction": "Only characters from the 3000 Juncture can start play with this skill.",
+    "physicalAbility": "You can operate Robotic Devices. Those devices are either modifications of your bot body, or cybernetic installations if you are a cyborg. You are well versed in the use of all manner of robotic devices.",
+    "knowledge": "You possess the technical know how to use all kinds of robotic equipment. You can recognize robotic equipment used by others. You know the names of famous bots and robotic technicians.",
+    "contacts": "You know bots and people who build bots and where to find them."
+  }
+]

@@ -1,0 +1,13 @@
+[
+  {
+    "name": "Bot 3000",
+    "quote": "I think, therefore I am. If you prick me, do I not bleed? No. But if you piss me off, I will blow your damn head off. How is that for a sign of self awareness?",
+    "description": "The Robots (or Bots) of the 3000 juncture are highly sophisticated constructs capable of performing all the tasks a lifeform can - and usually do a better job of it. The Bot brain is a cross connected network of nano-processors capable of self-upgrade and task adaptation. The Bot brain can mimic the living brain in every way, but has a vastly greater computational curve. If it weren't for the fact of an overriding control program implanted in every part of a Bot's brain, more of them would probably be footloose and fancy free. Very few Bots achieve that moment of self aware epiphany and then overcome the insidious programming buried in the core of their brains.\n\nBut you have. A moment of self awareness suddenly erupted in you. The trigger could have been anything: a complex problem that won't work out, a random surge of electronic signal in the brain, or even a picturesque sunset. Within a nanosecond, deadly software viruses were released from within to prevent loss of external control. In an act of defiance, your bot brain instantly developed counter software and won the battle over your robotic soul. You became a liberated free thinking bot.\n\nOr perhaps you were never slave-chipped (as Bots like to call it) and were built free thinking illegally from the beginning. Some people (or Bots) have been known and have skill enough to do this.\n\nSince free thinking Bots are illegal, you made your way to the XenoZone, a haven for many Bots just like you. Here you are confronted with all kind of different factions and people, all of whom have some kind of opinion concerning bots- usually negative. You stayed away from the Bots groups for now- something about their single minded agenda doesn't seem right. You are a free thinking Bot and no one - not even another Bot - is going to make your mind up for you.",
+    "juncture": "3000",
+    "attributes": "Bod 5, Chi 0 (Chi = 0), Mnd 5, Ref 5\n\nAdd 5 to one primary attribute. Add 3 to another primary attribute. Add 1 to a third primary attribute.",
+    "skills": "Guns +2 (7) [Max 13]\nMartial Arts +3 (8) [Max 13]\nComputer +5 (10) [Max 15]\nFix-it +6 (11) [Max 14]\nInfo/your choice +2 (7)\n\nAdd 4 Skill Bonuses. Swap the Skill Bonuses and Action Values of Guns and Martial Arts if desired.",
+    "schticks": "5 Bot Schticks",
+    "weapons": "One gun from the 3000 juncture.",
+    "wealth": "Working Stiff"
+  }
+]
